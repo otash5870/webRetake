@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details - EduLearn Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#1A56DB" />
+                    <path d="M12 6L4 10L12 14L20 10L12 6Z" fill="white" />
+                    <path d="M4 14L12 18L20 14" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                <span>EduLearn Academy</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="tutors.html">Tutors</a>
+                <a href="schedule.html">Schedule</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a href="register.html" class="btn btn-primary">Register Now</a>
+        </div>
+    </header>
+
+    <main id="course-details-page">
+        <div class="back-nav">
+            <div class="container">
+                <a href="courses.html" class="back-link">&larr; Back to Courses</a>
+            </div>
+        </div>
+
+        <section class="details-hero">
+            <div class="container">
+                <div id="details-badges" class="hero-badges">
+                    <!-- Badges injected here -->
+                </div>
+                <h1 id="details-title">Loading...</h1>
+                <p id="details-short-desc"></p>
+                <div id="details-meta-bar" class="hero-meta-bar">
+                    <!-- Meta items injected here -->
+                </div>
+            </div>
+        </section>
+
+        <section class="details-content">
+            <div class="container details-grid">
+                <div class="details-main">
+                    <div class="content-section">
+                        <h2>Course Overview</h2>
+                        <p id="details-long-desc"></p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>What You'll Learn</h2>
+                        <ul id="details-outcomes" class="outcomes-list">
+                            <!-- Outcomes injected here -->
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Schedule</h2>
+                        <div class="schedule-box">
+                            <div class="schedule-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <div>
+                                    <strong id="details-schedule-days"></strong>
+                                    <p id="details-schedule-time"></p>
+                                </div>
+                            </div>
+                            <div class="schedule-meta">
+                                <p>Duration: <span id="details-schedule-duration"></span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Your Instructor</h2>
+                        <div class="instructor-profile">
+                            <div class="instructor-img">
+                                <img id="details-instructor-img" src="" alt="">
+                            </div>
+                            <div class="instructor-info">
+                                <h3 id="details-instructor-name"></h3>
+                                <p id="details-instructor-role" class="instructor-title"></p>
+                                <p id="details-instructor-bio"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="details-sidebar">
+                    <div class="pricing-card">
+                        <div class="price-header">
+                            <span id="details-price" class="large-price"></span>
+                            <p>Course Fee</p>
+                        </div>
+                        <div class="pricing-actions">
+                            <button class="btn btn-primary btn-block">Request Registration</button>
+                            <button class="btn btn-outline-blue btn-block">Ask a Question</button>
+                        </div>
+                        <div class="sidebar-info-table">
+                            <h4>Course Details</h4>
+                            <div class="info-row">
+                                <span>Duration</span>
+                                <strong id="sidebar-duration"></strong>
+                            </div>
+                            <div class="info-row">
+                                <span>Format</span>
+                                <strong id="sidebar-format"></strong>
+                            </div>
+                            <div class="info-row">
+                                <span>Level</span>
+                                <strong id="sidebar-level"></strong>
+                            </div>
+                            <div class="info-row">
+                                <span>Category</span>
+                                <strong id="sidebar-category"></strong>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon-bg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                                <path d="M12 2L2 7l10 5l10-5l-10-5zM2 17l10 5l10-5M2 12l10 5l10-5"></path>
+                            </svg>
+                        </div>
+                        <span>EduLearn Academy</span>
+                    </div>
+                    <p>Empowering learners worldwide with quality education in IT, Business, Design, and Languages.</p>
+                    <div class="social-icons">
+                        <!-- Icons -->
+                    </div>
+                </div>
+                <!-- Other columns -->
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 EduLearn Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
